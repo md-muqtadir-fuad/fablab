@@ -1,6 +1,7 @@
 node_modules/
 .next/
 .next-verify/
+.next-firebase-verify/
 .next-stale-*/
 coverage/
 .DS_Store

@@ -1,0 +1,10 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Private design files are authorised and streamed by the Next.js server.
+    match /{object=**} {
+      allow read, write: if false;
+    }
+  }
+}
+

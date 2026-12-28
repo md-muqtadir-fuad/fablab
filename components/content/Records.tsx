@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { Booking, Enquiry } from "@/lib/server/db";
+import type { Booking, Enquiry } from "@/lib/server/data";
 import { mockEquipment } from "@/data/fixtures/equipment";
 import { Badge } from "@/components/ui/badge";
 import { RecordActions } from "@/components/forms/RecordActions";

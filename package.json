@@ -9,13 +9,14 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "playwright test",
-    "admin:create": "node scripts/create-admin.cjs"
+    "test:firebase": "npx firebase-tools emulators:exec --project demo-fablab --only auth,firestore,storage \"playwright test\"",
+    "admin:create": "node --env-file=.env.local scripts/create-admin.cjs"
   },
   "dependencies": {
     "@radix-ui/react-slot": "^1.3.1",
-    "better-sqlite3": "^13.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
+    "firebase-admin": "^14.4.0",
     "lucide-react": "^0.553.0",
     "next": "^15.5.24",
     "react": "^19.2.1",
@@ -27,7 +28,6 @@
     "@playwright/test": "^1.63.0",
     "@tailwindcss/postcss": "4.1.11",
     "@tailwindcss/typography": "^0.5.19",
-    "@types/better-sqlite3": "^9.6.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
@@ -38,6 +38,7 @@
     "typescript": "5.9.3"
   },
   "overrides": {
-    "postcss": "^8.5.23"
+    "postcss": "^8.5.23",
+    "uuid": "^11.1.1"
   }
 }
